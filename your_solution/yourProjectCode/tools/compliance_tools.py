@@ -119,7 +119,8 @@ def check_traveler_eligibility(
     eligible_ids: list[str] = []
     ineligible: list[dict[str, Any]] = []
 
-    for traveler in travelers:
+    for raw_traveler in travelers:
+        traveler = raw_traveler.model_dump() if hasattr(raw_traveler, "model_dump") else raw_traveler
         tid = traveler["id"]
         name = traveler.get("name", tid)
         exp_str = traveler.get("passport_expires")

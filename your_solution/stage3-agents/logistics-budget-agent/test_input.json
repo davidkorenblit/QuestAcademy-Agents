@@ -1,0 +1,19 @@
+{
+  "scenario_id": "s2",
+  "destination": "ETH",
+  "trip": {
+    "start_date": "2027-03-11",
+    "end_date": "2027-03-15",
+    "start_dow": "thu",
+    "end_dow": "mon"
+  },
+  "group_budget_ils": 17500,
+  "documents": [],
+  "travelers": [
+    { "id": "noa", "name": "נועה", "max_steps": null, "dietary": null, "personal_budget_ils": null, "wishes": ["שקט", "טבע"] },
+    { "id": "dana", "name": "דנה", "max_steps": 10, "dietary": null, "personal_budget_ils": null, "wishes": [] },
+    { "id": "itai", "name": "איתי", "max_steps": null, "dietary": "vegetarian", "personal_budget_ils": null, "wishes": ["חיי לילה"] },
+    { "id": "ran", "name": "רן", "max_steps": null, "dietary": null, "personal_budget_ils": 3200, "wishes": [] },
+    { "id": "yael", "name": "יעל", "max_steps": null, "dietary": null, "personal_budget_ils": null, "wishes": [] }
+  ]
+}

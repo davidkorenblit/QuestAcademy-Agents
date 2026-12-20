@@ -1,0 +1,17 @@
+{
+  "scenario_id": "s3",
+  "trip": {
+    "start_date": "2027-03-21",
+    "end_date": "2027-03-25",
+    "origin": "TLV"
+  },
+  "abroad_only": false,
+  "destinations_allowed": ["ETH", "ATH", "LON"],
+  "travelers": [
+    { "id": "noa", "name": "נועה", "passport_expires": "2030-08-01", "max_steps": null, "dietary": null },
+    { "id": "dana", "name": "דנה", "passport_expires": "2031-02-15", "max_steps": 10, "dietary": null },
+    { "id": "itai", "name": "איתי", "passport_expires": "2029-11-30", "max_steps": null, "dietary": "vegetarian" },
+    { "id": "ran", "name": "רן", "passport_expires": "2030-05-10", "max_steps": null, "dietary": null },
+    { "id": "yael", "name": "יעל", "passport_expires": "2027-05-20", "max_steps": null, "dietary": null }
+  ]
+}

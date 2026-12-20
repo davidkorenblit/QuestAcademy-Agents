@@ -1,0 +1,86 @@
+{
+  "agent": "logistics_budget_agent",
+  "action": "propose",
+  "destination": "ETH",
+  "transport": [
+    {
+      "transport_id": "T-ETH-F1",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-R2",
+      "date": "2027-03-15",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "total": 11200,
+    "by_category": {
+      "transport": 2800,
+      "lodging": 8400,
+      "activities": 0,
+      "documents": 0,
+      "local_transport": 0
+    },
+    "per_traveler": {
+      "noa": 2360,
+      "dana": 2360,
+      "itai": 1960,
+      "ran": 1960,
+      "yael": 2560
+    },
+    "remaining_group_budget_ils": 6300
+  },
+  "veto_reasons": [],
+  "notes_for_itinerary": "טיסת הלוך T-ETH-F1 (הגעה ב-08:25), טיסת חזור T-ETH-R2 (יציאה ב-19:30). פיצול לינה: נועה ודנה במלון ים סוף (H-ETH-1) למענה על אילוץ שקט ומדרגות (0 מדרגות), איתי, רן ויעל במלון הטיילת (H-ETH-2) בבילויים ולחיסכון בתקציב (הותרת 1,240 ש\"ח מרווח לרן לפעילויות).",
+  "summary": "הוצעו טיסות הלוך ושוב ופיצול חכם לשני מלונות ב-11,200 ש\"ח סה\"כ, תוך עמידה בכל אילוצי הנגישות, השקט והתקציב."
+}

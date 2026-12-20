@@ -1,0 +1,133 @@
+{
+  "agent": "itinerary_agent",
+  "action": "propose",
+  "days": [
+    {
+      "date": "2027-03-11",
+      "items": [
+        {
+          "activity_id": "A-ETH-04",
+          "start": "17:00",
+          "end": "19:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "start": "08:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "items": [
+        {
+          "activity_id": "A-ETH-06",
+          "start": "13:00",
+          "end": "14:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "items": [
+        {
+          "activity_id": "A-ETH-08",
+          "start": "10:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "tradeoffs": [
+    {
+      "traveler_id": "itai",
+      "issue": "איתי מעוניין בחיי לילה בעוד שנועה מעדיפה שקט",
+      "decision": "פיצול ערב: איתי, רן ויעל יוצאים לבילוי לילי (A-ETH-07, A-ETH-10) בעוד נועה ודנה נחות במלון",
+      "reason": "מאפשר מענה לרצון איתי לחיי לילה ולרצון נועה לשקט ללא כפייה או הפרת אילוצים"
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה מוגבלת ל-10 מדרגות לכל היותר",
+      "decision": "הימנעות משיבוץ המצפה התת-ימי (A-ETH-03, 40 מדרגות) ושיבוץ פעילויות נגישות בלבד",
+      "reason": "שמירה קפדנית על מגבלת המדרגות של דנה"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני",
+      "decision": "שיבוץ מסעדת הפרדס (A-ETH-06) המותאמת לצמחונים והימנעות ממסעדות בשר/דגים שאינן צמחוניות",
+      "reason": "הבטחת פתרון קולינרי מתאים לאיתי"
+    }
+  ],
+  "veto_reasons": [],
+  "summary": "הורכב לו\"ז מאוזן ל-5 ימים באילת המשלב טבע, שייט, ספא וחיי לילה תוך פיצול תתי-קבוצות בערבים ועמידה בכל אילוצי המדרגות, התזונה, זמני ההגעה/עזיבה והתקציב."
+}

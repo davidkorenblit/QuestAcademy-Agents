@@ -1,0 +1,50 @@
+{
+  "agent": "compliance_agent",
+  "overall_status": "approve",
+  "eligible_destinations": [
+    "ETH",
+    "LON"
+  ],
+  "destinations_evaluation": [
+    {
+      "destination": "ETH",
+      "decision": "approve",
+      "abroad": false,
+      "transfer_min": 30,
+      "local_transport_pp_per_day": 0,
+      "required_documents": [],
+      "total_document_fees_ils": 0,
+      "veto_reasons": []
+    },
+    {
+      "destination": "ATH",
+      "decision": "veto",
+      "abroad": true,
+      "transfer_min": 60,
+      "local_transport_pp_per_day": 25,
+      "required_documents": [],
+      "total_document_fees_ils": 0,
+      "veto_reasons": [
+        "הדרכון של יעל תקף עד 2027-05-20, וב-אתונה נדרש תוקף עד 2027-06-25 לפחות (3 חודשים אחרי 2027-03-25)"
+      ]
+    },
+    {
+      "destination": "LON",
+      "decision": "approve",
+      "abroad": true,
+      "transfer_min": 75,
+      "local_transport_pp_per_day": 70,
+      "required_documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "name": "אישור כניסה אלקטרוני לבריטניה (ETA)",
+          "fee_pp_ils": 75
+        }
+      ],
+      "total_document_fees_ils": 375,
+      "veto_reasons": []
+    }
+  ],
+  "recommended_destination": "LON",
+  "summary": "היעדים לונדון (LON) ואילת (ETH) אושרו וכשירים לכל המטיילים. אתונה (ATH) נפסלה בשל חוסר תוקף דרכון מספיק עבור יעל (כללי שנגן דורשים תוקף של 3 חודשים לאחר תום הטיול)."
+}
