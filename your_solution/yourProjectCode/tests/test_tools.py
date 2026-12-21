@@ -155,3 +155,17 @@ def test_get_langchain_tools_supports_tool_isolation() -> None:
     assert result["ok"] is True
     assert result["abroad"] is False
 
+
+def test_token_budget_tracker_enforces_hard_cap() -> None:
+    import pytest
+    from agents.base import TokenBudgetExceeded, TokenBudgetTracker
+
+    tracker = TokenBudgetTracker(max_tokens=1000)
+    tracker.record({"input_tokens": 600, "output_tokens": 200})
+    assert tracker.total_tokens == 800
+    assert tracker.calls == 1
+
+    with pytest.raises(TokenBudgetExceeded):
+        tracker.record({"input_tokens": 250, "output_tokens": 50})
+
+
