@@ -1,0 +1,250 @@
+{
+  "scenario_id": "s3",
+  "status": "feasible",
+  "destination": "LON",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "transport": [
+    {
+      "transport_id": "T-LON-F2",
+      "date": "2027-03-21",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-LON-R2",
+      "date": "2027-03-25",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-LON-3",
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-21",
+      "items": [
+        {
+          "activity_id": "A-LON-05",
+          "start": "19:00",
+          "end": "20:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "items": [
+        {
+          "activity_id": "A-LON-04",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-01",
+          "start": "13:30",
+          "end": "16:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-07",
+          "start": "19:30",
+          "end": "22:30",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-23",
+      "items": [
+        {
+          "activity_id": "A-LON-02",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-09",
+          "start": "14:00",
+          "end": "16:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "items": [
+        {
+          "activity_id": "A-LON-10",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-05",
+          "start": "13:30",
+          "end": "15:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-08",
+          "start": "20:00",
+          "end": "22:30",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "items": [
+        {
+          "activity_id": "A-LON-04",
+          "start": "09:30",
+          "end": "12:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-UK-ETA",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "budget": {
+    "total": 25480,
+    "by_category": {
+      "transport": 13500,
+      "lodging": 5680,
+      "activities": 4175,
+      "documents": 375,
+      "local_transport": 1750
+    }
+  },
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה מעדיפה טבע ושקט, בעוד איתי מעוניין בחיי לילה",
+      "decision": "שולבו יציאות לטבע (הייד פארק, גני קיו) במהלך היום עבור כל הקבוצה, ופעילויות חיי הלילה (מופע ווסט אנד, בר בסוהו) פוצלו בערב כך שאיתי, רן ויעל יוצאים, בעוד נועה ודנה נחות",
+      "reason": "מענה לרצונות השונים ללא כפיית חיי לילה על נועה וללא פגיעה במגבלת המדרגות של דנה"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני ולכן אינו יכול להשתתף בפעילויות אוכל שאינן צמחוניות",
+      "decision": "נבחרה מסעדה הודית צמחונית (A-LON-05) עבור כל הקבוצה, ונמנענו משיבוץ הסטייקהאוס",
+      "reason": "שמירה על אילוץ התזונה הצמחונית של איתי"
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה אינה יכולה לעלות יותר מ-10 מדרגות",
+      "decision": "דנה לא שובצה במגדל לונדון (60 מדרגות) ובבר בסוהו (14 מדרגות)",
+      "reason": "עמידה באילוץ פיזי קשיח"
+    }
+  ]
+}

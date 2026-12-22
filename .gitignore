@@ -8,4 +8,5 @@ __pycache__/
 *.pyo
 .DS_Store
 building-scaling-ai-agents-v8-fixed.pptx.pdf
+.step_cache/
 

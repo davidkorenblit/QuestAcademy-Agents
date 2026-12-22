@@ -1,0 +1,44 @@
+[
+  {
+    "step": 1,
+    "agent": "compliance_agent",
+    "action": "veto",
+    "summary": "יעדים שנפסלו ב-compliance: ATH: הדרכון של יעל תקף עד 2027-05-20, וב-אתונה נדרש תוקף עד 2027-06-11 לפחות (3 חודשים אחרי 2027-03-11)",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "compliance_agent",
+    "action": "approve",
+    "summary": "יעדים מאושרים חוקית: LON, ETH",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בחירת יעד מועמד: LON (מתוך LON, ETH)",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "logistics_budget_agent",
+    "action": "propose",
+    "summary": "הוצעה תחבורה ומלון העומדים בכל מגבלות המדרגות והתקציב, כולל מרווח נרחב לפעילויות.",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "itinerary_agent",
+    "action": "propose",
+    "summary": "הורכב לו\"ז יומי מאוזן ללונדון העומד בכל חלונות הזמן, התקציב, מגבלות הנגישות של דנה (עד 10 מדרגות) והעדפות המזון הצמחוני של איתי, כולל פיצול בערב לחיי לילה.",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית ל-LON עברה את validate_plan בהצלחה (עלות כוללת: 25570 ש\"ח).",
+    "round": 1
+  }
+]

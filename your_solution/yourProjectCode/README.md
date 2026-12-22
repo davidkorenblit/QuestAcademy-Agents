@@ -21,9 +21,9 @@
      * **Pre-fetch דטרמיניסטי** בתוך צמתי ה-LangGraph (מריץ את הכלים ב-Python ב-0 טוקנים) + הסרת קריאות כלים כפולות (`tool_names_override=[]` ב-`compliance` ו-`itinerary`, ורק `calculate_budget` ב-`logistics`).
      * **דדופליקציה + JSON קומפקטי** (`separators=(',', ':')`) לפעילויות.
    * **התוצאה שנמדדה:** ירידה מ-**`55,944` טוקנים** ל-**`16,433` טוקנים בלבד** לכל סבב 1 של `s1` ב-4 קריאות (`compliance`: 2,787 | `logistics`: 8,759 | `itinerary`: 4,887) — **חיסכון של ~70% (פי 3.4 פחות טוקנים)!**
-3. **תקינות JSON בעברית (`לו"ז`, `ש"ח`, `חו"ל`):**
-   * **מה קרה:** מודל `lite` פלט מירכאות לא-מוברחות (`"`) ותווי בקרה בתוך מחרוזות עבריות (`JSONDecodeError`).
-   * **התיקון:** הפעלת `response_mime_type="application/json"` בקריאות ללא כלים, `strict=False` בפרסר, והעלאת `max_output_tokens=3072`.
-4. **תקציב ריצה ומכסת Free Tier:**
-   * תקרת ברירת מחדל: `50,000` טוקנים לתרחיש (`GEMINI_TOKEN_BUDGET`) ו-`200,000` לכל 4 התרחישים (`GEMINI_TOTAL_TOKEN_BUDGET`), עם דילוג אוטומטי על תרחישים שכבר עברו `validate_plan`.
-   * *ממצא תפעולי:* ב-Free Tier של Gemini יש מגבלה של 20 בקשות/יום למודל; בזכות ההפחתה ל-~4 קריאות לתרחיש, כל 4 התרחישים (`s1`–`s4`) נכנסים בנוחות בתוך המכסה היומית.
+3. **תקינות JSON בעברית ו-Thinking Budget (`gemini-3.5-flash`):**
+   * **מה קרה:** מודל `gemini-3.5-flash` הוא Thinking model ושרף ~2,800 טוקנים על חשיבה פנימית מתוך `max_output_tokens`, מה שחתך JSON באמצע (`JSONDecodeError`), ומודל `lite` לפעמים לא ביצע escape למירכאות בעברית (`לו"ז`, `ש"ח`).
+   * **התיקון:** `thinking_budget=512` + `max_output_tokens=4096` + `response_mime_type="application/json"` + Step Cache (`.step_cache/`) + סניטייזר דטרמיניסטי (`graph/sanitizer.py`) ופיצול מודולרי של הגרף (`helpers.py`, `sanitizer.py`, `alternatives.py`, `travel_graph.py`) עם 12/12 בדיקות `pytest`.
+4. **תוצאה סופית שנמדדה (כל 4 התרחישים על `gemini-3.5-flash`):**
+   * `s1` (`LON`, `feasible`): `8,203` טוקנים (כולל Cache Hit) · `s2` (`ETH`, `feasible`): `11,034` טוקנים · `s3` (`LON`, `feasible`): `11,164` טוקנים · `s4` (`infeasible` + 2 חלופות מאומתות): `25,015` טוקנים.
+   * **סה"כ לכל 4 התרחישים יחד: `55,416` טוקנים (`14` קריאות)** — פחות מתרחיש אחד לפני האופטימיזציה, ו-**4/4 עברו את `validate.py` עם 0 שגיאות!**

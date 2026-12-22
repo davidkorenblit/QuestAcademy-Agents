@@ -1,0 +1,37 @@
+[
+  {
+    "step": 1,
+    "agent": "compliance_agent",
+    "action": "veto",
+    "summary": "יעדים שנפסלו ב-compliance: ETH: היעד אילת (ETH) אינו בחו\"ל (abroad=false) אך הוגדרה דרישה לחו\"ל בלבד (abroad_only=true). | ATH: הדרכון של יעל תקף עד 2027-05-20, וב-אתונה נדרש תוקף עד 2027-06-11 לפחות (3 חודשים אחרי 2027-03-11)",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "compliance_agent",
+    "action": "approve",
+    "summary": "יעדים מאושרים חוקית: LON",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בחירת יעד מועמד: LON (מתוך LON)",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "logistics_budget_agent",
+    "action": "veto",
+    "summary": "פסילה לוגיסטית/תקציבית ל-LON: group_budget: העלות הכוללת (21305 ש\"ח) חורגת מתקציב הקבוצה (17000 ש\"ח) ב-4305 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "travel_agent",
+    "action": "escalate",
+    "summary": "התרחיש s4 אינו בר-היתכנות תחת כל האילוצים; הופקו 2 חלופות מלאות מאומתות ושאלה לנועה.",
+    "round": 1
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "step": 1,
+    "agent": "compliance_agent",
+    "action": "veto",
+    "summary": "יעדים שנפסלו ב-compliance: ATH: הדרכון של יעל תקף עד 2027-05-20, וב-אתונה נדרש תוקף עד 2027-06-15 לפחות (3 חודשים אחרי 2027-03-15)",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "compliance_agent",
+    "action": "approve",
+    "summary": "יעדים מאושרים חוקית: ETH, LON",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בחירת יעד מועמד: ETH (מתוך ETH, LON)",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "logistics_budget_agent",
+    "action": "propose",
+    "summary": "נבחרו טיסות פנימיות והוגדרה חלוקת מלונות המקיימת את כל הצרכים (שקט, מדרגות, תקציב אישי של רן) עם יתרה נרחבת לפעילויות.",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "itinerary_agent",
+    "action": "propose",
+    "summary": "הורכב לו\"ז יומי מאוזן לכל ימי הטיול באילת תוך עמידה בכל אילוצי המדרגות, התזונה, תקציב הפעילויות וחלונות הזמן.",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית ל-ETH עברה את validate_plan בהצלחה (עלות כוללת: 16150 ש\"ח).",
+    "round": 1
+  }
+]

@@ -132,7 +132,8 @@ def build_specialist_graph(
         if m.strip() and m.strip() != chosen_model
     ]
     model_chain = [chosen_model, *fallback_models]
-    max_output_tokens = int(os.getenv("GEMINI_MAX_OUTPUT_TOKENS", "3072"))
+    max_output_tokens = int(os.getenv("GEMINI_MAX_OUTPUT_TOKENS", "4096"))
+    thinking_budget = int(os.getenv("GEMINI_THINKING_BUDGET", "512"))
     api_key = os.getenv("GEMINI_API_KEY")
 
     tools = get_langchain_tools(tool_names) if tool_names else []
@@ -146,6 +147,7 @@ def build_specialist_graph(
         }
         if "lite" not in m_name.lower():
             kwargs["temperature"] = temperature
+            kwargs["thinking_budget"] = thinking_budget
         if not tools:
             kwargs["response_mime_type"] = "application/json"
         llm_inst = ChatGoogleGenerativeAI(**kwargs)
